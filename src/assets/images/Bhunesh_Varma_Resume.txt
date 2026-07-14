@@ -1,0 +1,87 @@
+bhunesh varma 
+Valsad, Gujarat 
+6351345962
+bhuneshvarma63@gmail.com
+
+Summary
+Innovative web developer with a
+proven track record in creating
+and optimizing websites across
+diverse industries. Core competencies
+include coding, design, and user
+experience enhancement, leading
+to increased website trafc and
+improved user engagement. Adept
+at problem-solving and adapting to
+new technologies while efectively
+communicating with teams to drive
+project success. Seeking a challenging
+position in a reputable organization to
+further develop skills and contribute to
+impactful digital solutions
+
+Experience
+Mern Stack Developer 
+Arth technology                   08/2025 - 02/2026
+vadodra,gujarat 
+Dedicated and motivated MERN Stack Developer with a background in BCA
+and MCA. Skilled in modern web technologies and passionate about creating
+efficient, user-focused applications.
+
+Skills
+HTML5
+CSS3
+JavaScript
+Bootstrap
+React
+Tailwind CSS
+Node.js
+Express.js
+Laravel
+PHP
+MongoDB
+Flutter
+Dart
+Python
+Git
+GitHub
+VS Code
+Postman
+Vite
+SQL
+JIRA
+REST
+
+Education
+(MCA) Parul University                   Master of Computer Applications 
+12/2024
+vadodra,gujarat
+(BCA)College of Applied Science & Professional Studies                   Computer application 
+04/2022
+chikhli,gujarat
+(12th)S.M.S.M High School                   Commarce 
+03/2019
+dharampur,valsad,gujarat
+(10th) S.M.S.M High School Dharampur                   Computer 
+04/2017
+dharampur,valsad,gujarat
+
+Languages
+English
+Hindi
+Gujarati
+
+Projects
+Pharmacy Management System      Jul 2023 – Oct 2023
+
+I made a full website for managing a pharmacy. It helped me understand how to plan and complete a full project.
+
+
+E-Commerce Platform                  Jan 2022 – Apr 2022
+
+I built an online shopping website where users can see products and place orders. It helped me improve my development skills.
+
+
+iNotebook                                    Mar 2024 – May 2024
+
+I made a web app using Node.js and React. It lets users create and save notes. It has login features and keeps passwords safe.
